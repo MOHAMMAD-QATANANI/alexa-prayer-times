@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "timezone": "Asia/Amman",
+  "source": "Jordan Ministry of Awqaf",
+  "days": {
+    "2026-11-30": {
+      "fajr": "05:51",
+      "dhuhr": "12:25",
+      "asr": "15:13",
+      "maghrib": "17:39",
+      "isha": "18:58"
+    },
+    "2026-12-01": {
+      "fajr": "05:52",
+      "dhuhr": "12:26",
+      "asr": "15:13",
+      "maghrib": "17:38",
+      "isha": "18:58"
+    }
+  }
+}
