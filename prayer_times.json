@@ -3,17 +3,17 @@
   "timezone": "Asia/Amman",
   "source": "Jordan Ministry of Awqaf",
   "days": {
-    "2026-12-22": {
-      "fajr": "06:05",
-      "dhuhr": "12:35",
-      "asr": "15:19",
-      "maghrib": "17:43",
-      "isha": "19:04"
-    },
     "2026-12-23": {
       "fajr": "06:06",
       "dhuhr": "12:36",
       "asr": "15:19",
+      "maghrib": "17:44",
+      "isha": "19:05"
+    },
+    "2026-12-24": {
+      "fajr": "06:06",
+      "dhuhr": "12:36",
+      "asr": "15:20",
       "maghrib": "17:44",
       "isha": "19:05"
     }
